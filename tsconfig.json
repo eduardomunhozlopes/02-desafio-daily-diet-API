@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "module": "ESNext",              // ← Mudança principal
+    "moduleResolution": "bundler",   // ← Mudança principal  
+    "target": "ES2022",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    },
+    "typeRoots": ["./node_modules/@types", "./src/@types"],
+    
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    
+    "strict": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*"]
+}
